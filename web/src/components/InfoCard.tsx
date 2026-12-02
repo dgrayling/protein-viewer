@@ -58,6 +58,18 @@ function AncestorStatus({ ancestor, error }: { ancestor?: AncestorInfo; error?: 
   );
 }
 
+/** Data credits (UniProt and AlphaFold DB are CC BY 4.0) and the not-for-clinical-use notice. */
+function LegalLine() {
+  return (
+    <p className="muted small legal-line">
+      Data: Ensembl, UniProt, AlphaFold DB (CC BY 4.0). Predictions may be wrong; not for clinical use.{' '}
+      <a href="https://danielgrayling.dev/legal/" target="_blank" rel="noreferrer">
+        Terms &amp; credits
+      </a>
+    </p>
+  );
+}
+
 export function InfoCard(props: Props) {
   const { tree, node, previousLeafId, uniprot, loading, pinnedId, onTogglePin, ancestor, ancestorError } = props;
   const isPinned = pinnedId === node.id;
@@ -78,6 +90,7 @@ export function InfoCard(props: Props) {
         </p>
         <p className={`event event--${node.event}`}>{EVENT_LABEL[node.event ?? 'unknown']}</p>
         <AncestorStatus ancestor={ancestor} error={ancestorError} />
+        <LegalLine />
       </div>
     );
   }
@@ -115,6 +128,7 @@ export function InfoCard(props: Props) {
           {node.leaf.proteinId}
         </p>
       )}
+      <LegalLine />
     </div>
   );
 }

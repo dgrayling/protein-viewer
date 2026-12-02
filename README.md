@@ -84,3 +84,9 @@ Next:
 [Ensembl Compara](https://rest.ensembl.org), [UniProt](https://www.uniprot.org),
 [AlphaFold DB](https://alphafold.ebi.ac.uk), [ESMFold](https://huggingface.co/facebook/esmfold_v1),
 [IQ-TREE](https://iqtree.github.io), [Mol*](https://molstar.org).
+
+## License
+
+Copyright © 2026 Daniel Grayling. All rights reserved. This is proprietary software: see [LICENSE](LICENSE). It is provided as is, without warranty, and the author accepts no liability for its use.
+
+For exploration and education only: not a medical, diagnostic or clinical tool. Predicted structures and trees may be wrong.
